@@ -8,3 +8,7 @@ cat generated.js | node ./bin/trust-check.js --json
 ```
 
 Open `public/index.html` for a local paste-and-check UI.
+
+## Review Categories
+
+The first version focuses on executable-code risk, hardcoded secrets, unfinished notes, and missing-test reminders.
