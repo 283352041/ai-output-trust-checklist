@@ -1,0 +1,24 @@
+{
+  "name": "ai-output-trust-checklist",
+  "version": "0.1.0",
+  "description": "Score AI-generated code for review risks.",
+  "type": "module",
+  "bin": {
+    "trust-check": "./bin/trust-check.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/trust-check.js"
+  },
+  "keywords": [
+    "developer-tools",
+    "ai",
+    "cli",
+    "github"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
